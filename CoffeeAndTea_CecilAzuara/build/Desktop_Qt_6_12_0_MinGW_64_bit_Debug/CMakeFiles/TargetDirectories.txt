@@ -1,0 +1,5 @@
+C:/CoffeeAndTea_CecilAzuara/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/GymControl_Clase1.dir
+C:/CoffeeAndTea_CecilAzuara/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/CoffeeAndTea_CecilAzuara/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/CoffeeAndTea_CecilAzuara/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/GymControl_Clase1_autogen_timestamp_deps.dir
+C:/CoffeeAndTea_CecilAzuara/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/GymControl_Clase1_autogen.dir
