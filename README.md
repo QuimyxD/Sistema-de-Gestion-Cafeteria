@@ -3,7 +3,7 @@
 
 # GymControl_Clase1 - Aplicación de Escritorio en C++ y Qt 6
 
-Este repositorio contiene el desarrollo e implementación de **Coffee and Tea**, una aplicación de escritorio desarrollada en **C++17** utilizando el framework **Qt 6 (Qt Widgets)**. El objetivo principal es gestionar de manera integral las operaciones de un gimnasio, incluyendo el control de socios, membresías, pagos, asistencias, inventario de equipos y programación de mantenimiento.
+Este repositorio contiene el desarrollo e implementación de **Coffee and Tea**, una aplicación de escritorio desarrollada en **C++17** utilizando el framework **Qt 6 (Qt Widgets)**. El objetivo principal es gestionar de manera integral las operaciones de un gimnasio, incluyendo el control de socios, membresías, pagos, asistencias, inventario de equipos y programación de mantenimiento utilizando Programación Orientada a Objetos avanzada y QT para la interfaz Gráfica.
 
 ---
 
